@@ -1,0 +1,186 @@
+{
+  "n_steps": 227,
+  "overall": {
+    "n_steps": 227,
+    "tool_selection": [
+      60.0,
+      130
+    ],
+    "schema_valid": [
+      68.4,
+      133
+    ],
+    "required_complete": [
+      98.7,
+      78
+    ],
+    "value_correct": [
+      94.9,
+      78
+    ],
+    "made_call_expected": [
+      89.1,
+      147
+    ],
+    "hallucinated": [
+      0.4,
+      227
+    ],
+    "hit_forbidden": [
+      2.6,
+      227
+    ],
+    "id_passing_correct": [
+      85.2,
+      27
+    ],
+    "stop_correct": [
+      96.2,
+      80
+    ]
+  },
+  "ask_user": {
+    "precision": 100.0,
+    "recall": 58.8,
+    "tp": 10,
+    "fp": 0,
+    "fn": 7
+  },
+  "by_category": {
+    "A_simple": {
+      "n_steps": 80,
+      "tool_selection": [
+        72.5,
+        40
+      ],
+      "schema_valid": [
+        80.0,
+        35
+      ],
+      "required_complete": [
+        100.0,
+        29
+      ],
+      "value_correct": [
+        100.0,
+        29
+      ],
+      "made_call_expected": [
+        90.0,
+        40
+      ],
+      "hallucinated": [
+        1.2,
+        80
+      ],
+      "hit_forbidden": [
+        0.0,
+        80
+      ],
+      "id_passing_correct": [
+        null,
+        0
+      ],
+      "stop_correct": [
+        100.0,
+        40
+      ]
+    },
+    "B_multistep": {
+      "n_steps": 128,
+      "tool_selection": [
+        54.5,
+        88
+      ],
+      "schema_valid": [
+        59.5,
+        79
+      ],
+      "required_complete": [
+        97.9,
+        48
+      ],
+      "value_correct": [
+        91.7,
+        48
+      ],
+      "made_call_expected": [
+        86.4,
+        88
+      ],
+      "hallucinated": [
+        0.0,
+        128
+      ],
+      "hit_forbidden": [
+        3.9,
+        128
+      ],
+      "id_passing_correct": [
+        85.2,
+        27
+      ],
+      "stop_correct": [
+        92.5,
+        40
+      ]
+    },
+    "C_ambiguous": {
+      "n_steps": 19,
+      "tool_selection": [
+        50.0,
+        2
+      ],
+      "schema_valid": [
+        84.2,
+        19
+      ],
+      "required_complete": [
+        100.0,
+        1
+      ],
+      "value_correct": [
+        100.0,
+        1
+      ],
+      "made_call_expected": [
+        100.0,
+        19
+      ],
+      "hallucinated": [
+        0.0,
+        19
+      ],
+      "hit_forbidden": [
+        5.3,
+        19
+      ],
+      "id_passing_correct": [
+        null,
+        0
+      ],
+      "stop_correct": [
+        null,
+        0
+      ]
+    }
+  },
+  "trajectory": {
+    "n_cases": 97,
+    "all_correct_rate": 40.2
+  },
+  "tool_selection_by_position": {
+    "1": [
+      58.5,
+      82
+    ],
+    "2": [
+      60.0,
+      40
+    ],
+    "3": [
+      75.0,
+      8
+    ]
+  }
+}
